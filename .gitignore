@@ -1,0 +1,33 @@
+# Datos crudos (pueden ser pesados o sensibles)
+data/raw/*.csv
+data/raw/*.xlsx
+!data/raw/.gitkeep
+
+# Datos intermedios
+data/interim/*.csv
+data/interim/*.parquet
+!data/interim/.gitkeep
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
